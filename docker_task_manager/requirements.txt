@@ -1,0 +1,23 @@
+# Runtime dependencies for the task manager application.
+#
+# This file was generated with:
+#
+#     pip freeze > requirements.txt
+#
+# It is intentionally empty of packages. The application uses only the
+# Python standard library:
+#
+#     abc                the TaskRepository interface
+#     datetime           due dates and overdue calculations
+#     enum               Status, Priority and Role
+#     hashlib, secrets   salted password hashing
+#     os, tempfile       safe atomic file writes
+#     unittest           the test suite
+#
+# Keeping the runtime dependency list empty means the application runs on
+# any machine with a supported Python version, with no install step
+# beyond creating the virtual environment.
+#
+# Development-only tools (the linter) are listed separately in
+# requirements-dev.txt, so they are never installed onto a machine that
+# only needs to run the application.

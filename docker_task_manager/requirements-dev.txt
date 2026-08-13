@@ -1,0 +1,10 @@
+# Development dependencies: linting and code style checks.
+#
+# Install these in addition to requirements.txt when working on the code:
+#
+#     pip install -r requirements-dev.txt
+#
+# flake8 bundles pycodestyle (PEP 8 style rules), pyflakes (unused
+# imports, undefined names) and mccabe (complexity), which together
+# cover the checks configured in .flake8.
+flake8>=7.0.0
